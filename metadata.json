@@ -1,0 +1,6 @@
+{
+  "name": "Oppo A9 Simulator",
+  "description": "An interactive digital simulation of an Oppo A9 smartphone powered by Android (ColorOS) with simulated SIM card connectivity, phone calls, SMS messaging, settings, and Google applications powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
